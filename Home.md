@@ -1,4 +1,6 @@
-Welcome to the Todo-Application wiki!
+# Welcome to the Todo-Application wiki!
 
-Installation
-Here is an [Installation Guide](https://github.com/NewOsakA/TodoApp/wiki/Installation-Guide)
+***
+
+# Installation
+[Installation Guide](https://github.com/Pong50887/Todo-Application/wiki/Installation-Guide)
